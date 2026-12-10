@@ -1,0 +1,118 @@
+{
+  "environment": {
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.5.1+cu121",
+    "opencv": "5.1.0",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cuda": "12.1",
+    "commit": "ee06fa68dbb20303f334fbc257dad71d4149603b",
+    "seed": 2026,
+    "keypoints": 1024,
+    "precision": "float32",
+    "cudnn_benchmark": true,
+    "weights_sha256": "79f0d862bb41abedd8dda33a9b0120f4dcd619c43a90398175bad1a019192e3a"
+  },
+  "timing": {
+    "detector_only": {
+      "mean_ms": 6.0439680002309615,
+      "median_ms": 5.784100001619663,
+      "p95_ms": 7.232020001902129,
+      "peak_allocated_mib": 307.09326171875
+    },
+    "all_heads": {
+      "mean_ms": 24.51616499987722,
+      "median_ms": 24.72335000129533,
+      "p95_ms": 26.544694998665364,
+      "peak_allocated_mib": 609.630859375
+    }
+  },
+  "rotation": {
+    "auc_1px_percent": 58.087522861049735,
+    "auc_2px_percent": 70.81197586888861,
+    "auc_3px_percent": 74.88990861170014,
+    "pairs": 740,
+    "scenes": [
+      "i_ajuntament",
+      "i_autannes",
+      "i_bologna",
+      "i_books",
+      "i_boutique",
+      "i_bridger",
+      "i_brooklyn",
+      "i_castle",
+      "i_chestnuts",
+      "i_crownday",
+      "i_dome",
+      "i_duda",
+      "i_fenis",
+      "i_fog",
+      "i_fruits",
+      "i_gonnenberg",
+      "i_greenhouse",
+      "i_greentea",
+      "i_indiana",
+      "i_kions"
+    ]
+  },
+  "hpatches": {
+    "pairs": 540,
+    "mean_matches3": 535.674074074074,
+    "repeatability_percent": {
+      "1": 33.55878997772636,
+      "2": 49.85288151940864,
+      "3": 57.20846331582777
+    },
+    "mean_localization_px": 0.9994945398564477,
+    "opencv_dlt_auc_percent": {
+      "1": 39.42455562174824,
+      "3": 72.47796664116778,
+      "5": 82.45439188860126
+    },
+    "all_outputs_finite": true,
+    "minimum_covariance_eigenvalue": 0.010203308425843716,
+    "ranking": [
+      {
+        "budget": 128,
+        "score": "keypoint_scores",
+        "rep3_percent": 46.259502437283814
+      },
+      {
+        "budget": 128,
+        "score": "ranker_scores",
+        "rep3_percent": 53.367702470730585
+      },
+      {
+        "budget": 256,
+        "score": "keypoint_scores",
+        "rep3_percent": 51.51340597009343
+      },
+      {
+        "budget": 256,
+        "score": "ranker_scores",
+        "rep3_percent": 54.835843841699486
+      },
+      {
+        "budget": 512,
+        "score": "keypoint_scores",
+        "rep3_percent": 55.19888586669725
+      },
+      {
+        "budget": 512,
+        "score": "ranker_scores",
+        "rep3_percent": 56.33214898730448
+      },
+      {
+        "budget": 1024,
+        "score": "keypoint_scores",
+        "rep3_percent": 57.20846331582777
+      },
+      {
+        "budget": 1024,
+        "score": "ranker_scores",
+        "rep3_percent": 57.20846331582777
+      }
+    ]
+  }
+}

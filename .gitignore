@@ -58,3 +58,6 @@ ENV/
 
 # OS
 .DS_Store
+
+# Local evaluation datasets and auxiliary checkout
+data/
