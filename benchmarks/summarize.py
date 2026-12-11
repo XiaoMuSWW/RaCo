@@ -56,7 +56,7 @@ text = f'''# RaCo 性能复测报告
 
 使用官方发布权重对 HPatches 全部 540 对图像、20 场景的 740 个旋转图像对、排序模块和推理耗时进行了实测。以下是独立实现的论文设置复测，不是作者原始评测代码的逐位复现，也不覆盖论文所有实验。
 
-主要发现：HPatches 的 1px/3px 重复率为 {h['repeatability_percent']['1']:.2f}% / {h['repeatability_percent']['3']:.2f}%，接近论文的 33.9% / 58.5%；128 点预算下 ranker 将 3px 重复率从 {ranks[0]['rep3_percent']:.2f}% 提升至 {ranks[1]['rep3_percent']:.2f}%。旋转重复率 AUC 在本次设置下低于论文，尚未严格复现其数值。完整模型耗时明显高于仅检测器，需要按应用是否使用两个附加 head 选择计时口径。
+主要发现：HPatches 的 1px/3px 重复率为 {h['repeatability_percent']['1']:.2f}% / {h['repeatability_percent']['3']:.2f}%，接近论文的 33.9% / 58.5%；128 点预算下 ranker 将 3px 重复率从 {ranks[0]['rep3_percent']:.2f}% 提升至 {ranks[1]['rep3_percent']:.2f}%。1024 点旋转测试低于论文。按论文设定改用 200 点后，1/2/3px AUC 为 73.92% / 80.46% / 81.66%，相对论文为 +2.42 / +2.16 / +2.16 个百分点。完整模型耗时明显高于仅检测器，需要按应用是否使用两个附加 head 选择计时口径。
 
 ## 环境
 
@@ -75,7 +75,7 @@ text = f'''# RaCo 性能复测报告
 |---|---:|---:|---:|
 {rot_table}
 
-实际完成 {rot['pairs']} 对。选用排序后的前 20 个合格场景的参考帧；512×512，0–360°、10° 步长，每对独立噪声 σ=10/255。论文没有公开精确选图列表、随机种子，也未在 §4.3 明确关键点预算，因此不能把差值全部归因于模型。选图清单见 `summary.json`。
+实际完成 {rot['pairs']} 对。选用排序后的前 20 个合格场景的参考帧；512×512，0–360°、10° 步长，每对独立噪声 σ=10/255。论文 §4.3 使用 200 个关键点，本表使用 1024 个点，两者预算不同。精确选图清单和随机种子也可能不同。200 点实验见 results/rotation200/。选图清单见 `summary.json`。
 
 ## HPatches 真值对应评测
 
@@ -121,7 +121,7 @@ text = f'''# RaCo 性能复测报告
 
 上游 README 链接的 Glue Factory `docs/raco.md` 检查时返回 404，当前 checkout 未找到 RaCo 专用配置。本次采用独立评测实现，插值、共视判断、坐标约定、统计聚合或选图差异均可能影响数字；不通过调整参数使结果贴近论文。
 
-尚未复测 MegaDepth1800、ETH3D、DNIM、ETH3D 三角化/协方差标定、重新训练及 ALIKED + LightGlue+ learned matching。不能将本次结果解释为这些实验的复现结论。
+尚未复测 MegaDepth1800、ETH3D、DNIM、ETH3D 三角化/协方差标定、重新训练。LightGlue+ 补充实验见 [逐项记录](ADDITIONAL.md)。不能将本次结果解释为这些实验的复现结论。
 
 参考：[论文正文与附录](https://arxiv.org/html/2602.15755v1)、[官方 RaCo](https://github.com/cvg/RaCo)、[Glue Factory HPatches 加载器](https://github.com/cvg/glue-factory/blob/2d17e3b3bd7d30f0c828d4c4d3eac4ecefbf283d/gluefactory/datasets/hpatches.py)、[HPatches 数据说明](https://github.com/hpatches/hpatches-dataset)。
 '''
