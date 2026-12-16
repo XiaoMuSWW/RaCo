@@ -153,6 +153,8 @@ print(output.keys())
 
 - [评测指南](benchmarks/README.md)提供运行命令和数据准备说明。
 - [基础实验报告](results/REPORT.md)记录 HPatches 重复率、关键点排序、旋转和运行时间。
+- [ETH3D 双视图与多视图实验](results/eth3d/README.md)对比相对位姿、等权和协方差加权三角化，附 [ETH3D 官方程序复测结果](results/eth3d/reference/README.md)。
+- [DNIM 跨时间光照测试](results/dnim/README.md)比较 17 个场景中的随机时段和昼夜图像对。
 - [补充实验](results/ADDITIONAL.md)说明 200 点旋转测试、线性 DLT、学习匹配及尚未复现的项目。
 - [实测与参考值的差异](results/additional_deltas.csv)按方法和阈值列出对比结果。
 
