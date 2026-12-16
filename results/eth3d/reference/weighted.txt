@@ -1,0 +1,9 @@
+Loading reconstruction: data/eth3d/terrace/weighted.ply
+Loading scan: data/eth3d/terrace/dslr_scan_eval/scan1.ply
+Loading scan: data/eth3d/terrace/dslr_scan_eval/scan2.ply
+Computing completeness
+Computing accuracy
+Tolerances: 0.005 0.01 0.02
+Completenesses: 0.000360626 0.00262365 0.0154919
+Accuracies: 0.439372 0.666363 0.828004
+F1-scores: 0.000720661 0.00522671 0.0304147

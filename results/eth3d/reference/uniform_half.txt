@@ -1,0 +1,9 @@
+Loading reconstruction: data/eth3d/terrace/uniform_half.ply
+Loading scan: data/eth3d/terrace/dslr_scan_eval/scan1.ply
+Loading scan: data/eth3d/terrace/dslr_scan_eval/scan2.ply
+Computing completeness
+Computing accuracy
+Tolerances: 0.005 0.01 0.02
+Completenesses: 0.000288075 0.00207847 0.0117114
+Accuracies: 0.523539 0.752113 0.900571
+F1-scores: 0.000575832 0.00414548 0.023122
