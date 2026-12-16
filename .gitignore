@@ -61,3 +61,8 @@ ENV/
 
 # Local evaluation datasets and auxiliary checkout
 data/
+
+
+# 
+
+*.pptx
