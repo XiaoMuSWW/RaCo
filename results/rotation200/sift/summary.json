@@ -1,0 +1,28 @@
+{
+  "auc_1px_percent": 61.03285244320817,
+  "auc_2px_percent": 66.64906670716434,
+  "auc_3px_percent": 68.17622636088963,
+  "pairs": 740,
+  "scenes": [
+    "i_ajuntament",
+    "i_autannes",
+    "i_bologna",
+    "i_books",
+    "i_boutique",
+    "i_bridger",
+    "i_brooklyn",
+    "i_castle",
+    "i_chestnuts",
+    "i_crownday",
+    "i_dome",
+    "i_duda",
+    "i_fenis",
+    "i_fog",
+    "i_fruits",
+    "i_gonnenberg",
+    "i_greenhouse",
+    "i_greentea",
+    "i_indiana",
+    "i_kions"
+  ]
+}

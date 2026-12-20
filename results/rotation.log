@@ -1,0 +1,80 @@
+[RaCo] Loaded weights from https://github.com/cvg/RaCo/releases/download/v1.0.0/raco.pth
+Rotation: i_ajuntament
+Rotation: i_autannes
+Rotation: i_bologna
+Rotation: i_books
+Rotation: i_boutique
+Rotation: i_bridger
+Rotation: i_brooklyn
+Rotation: i_castle
+Rotation: i_chestnuts
+Rotation: i_crownday
+Rotation: i_dome
+Rotation: i_duda
+Rotation: i_fenis
+Rotation: i_fog
+Rotation: i_fruits
+Rotation: i_gonnenberg
+Rotation: i_greenhouse
+Rotation: i_greentea
+Rotation: i_indiana
+Rotation: i_kions
+{
+  "environment": {
+    "python": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.5.1+cu121",
+    "opencv": "5.1.0",
+    "numpy": "2.5.4",
+    "platform": "Windows-11-10.0.22631-SP0",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cuda": "12.1",
+    "commit": "ee06fa68dbb20303f334fbc257dad71d4149603b",
+    "seed": 2026,
+    "keypoints": 1024,
+    "precision": "float32",
+    "cudnn_benchmark": true,
+    "weights_sha256": "79f0d862bb41abedd8dda33a9b0120f4dcd619c43a90398175bad1a019192e3a"
+  },
+  "timing": {
+    "detector_only": {
+      "mean_ms": 6.0439680002309615,
+      "median_ms": 5.784100001619663,
+      "p95_ms": 7.232020001902129,
+      "peak_allocated_mib": 307.09326171875
+    },
+    "all_heads": {
+      "mean_ms": 24.51616499987722,
+      "median_ms": 24.72335000129533,
+      "p95_ms": 26.544694998665364,
+      "peak_allocated_mib": 609.630859375
+    }
+  },
+  "rotation": {
+    "auc_1px_percent": 58.087522861049735,
+    "auc_2px_percent": 70.81197586888861,
+    "auc_3px_percent": 74.88990861170014,
+    "pairs": 740,
+    "scenes": [
+      "i_ajuntament",
+      "i_autannes",
+      "i_bologna",
+      "i_books",
+      "i_boutique",
+      "i_bridger",
+      "i_brooklyn",
+      "i_castle",
+      "i_chestnuts",
+      "i_crownday",
+      "i_dome",
+      "i_duda",
+      "i_fenis",
+      "i_fog",
+      "i_fruits",
+      "i_gonnenberg",
+      "i_greenhouse",
+      "i_greentea",
+      "i_indiana",
+      "i_kions"
+    ]
+  }
+}

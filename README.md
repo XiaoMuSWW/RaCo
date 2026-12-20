@@ -1,3 +1,5 @@
+<p align="center">English · <a href="README.zh-CN.md">简体中文</a> · <a href="docs/RaCo.zh-CN.md">中文论文详解</a></p>
+
 <p align="center">
   <h1 align="center">RaCo: Ranking and Covariance<br>for Practical Learned Keypoints</h1>
   <p align="center">
